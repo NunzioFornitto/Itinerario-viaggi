@@ -1,0 +1,8 @@
+{
+  "name": "Itinerario di Viaggi",
+  "description": "A comprehensive travel assistant that plans itineraries, identifies landmarks via camera, and finds local gems using Google Maps grounding.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}

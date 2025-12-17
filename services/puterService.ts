@@ -224,7 +224,20 @@ export const analyzeLandmark = async (base64Image: string, language: Language): 
         ? base64Image
         : `data:image/jpeg;base64,${base64Image}`;
 
-    const prompt = `Identify this landmark or object. Give me a 2-paragraph summary including its history and a fun fact. If it's not a landmark, describe what is in the image. Write the response in ${langName}.`;
+    // Prompt engineering to force detailed, confident responses
+    const prompt = `You are an encyclopedic art historian and expert tour guide.
+    Analyze the image provided. It depicts a famous public landmark.
+    
+    Task: Provide a COMPREHENSIVE HISTORICAL REPORT.
+    
+    1. **Identity**: Name the building and location with high confidence. Do not be vague. If you recognize it, state the name clearly.
+    2. **Origins & Construction**: When was it built? Who were the architects? 
+    3. **Historical Evolution**: Discuss key events (e.g., wars, reconstructions, renovations).
+    4. **Architectural Analysis**: Describe the style (e.g., Baroque, Gothic, Neoclassical), the facade, columns, and artistic elements in detail.
+    5. **Cultural Significance**: Why is it important to the local people?
+    
+    Output format: Detailed paragraphs. Do not summarize. Give me a history lesson.
+    Write the response in ${langName}.`;
 
     try {
         // According to Puter docs, we pass the image as an argument
@@ -233,7 +246,11 @@ export const analyzeLandmark = async (base64Image: string, language: Language): 
 
         return response?.message?.content || response?.text || response?.toString() || "Could not analyze image.";
     } catch (error) {
-        console.error("Puter Vision Error:", error);
+        console.error("Puter Vision Error FULL:", error);
+        // If it's an object, log its properties
+        if (typeof error === 'object') {
+            console.error("Error details:", JSON.stringify(error));
+        }
         throw error;
     }
 };

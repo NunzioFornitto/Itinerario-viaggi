@@ -8,7 +8,7 @@ Un'applicazione web moderna per pianificare viaggi, esplorare luoghi e analizzar
 
 ### 1. 📅 Smart Trip Planner (Pianificatore)
 Crea itinerari di viaggio dettagliati giorno per giorno in pochi secondi.
-- **Come funziona**: Inserisci destinazione, budget, giorni e interessi.
+- **Come funziona**: Inserisci destinazione, budget, giorni e interessi.  
 - **Tecnologia**: Usa **GPT-4o** (via Puter.js) per generare un piano strutturato in formato JSON.
 - **Output**: Attività divise per orari, temi giornalieri e consigli pratici.
 

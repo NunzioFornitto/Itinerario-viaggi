@@ -53,7 +53,7 @@ Scatta o carica una foto di un monumento per sapere cos'è.
    ```
 
 4. **Apri il browser**:
-   Visita `http://localhost:5173` (o la porta indicata).
+   Visita `http://localhost:5173` (o la porta indicata).   
 
 ## 🔒 Privacy & Sicurezza
 - **Nessuna API Key**: Non serve inserire carte di credito o chiavi di OpenAI/Google.

@@ -4,7 +4,7 @@ Un'applicazione web moderna per pianificare viaggi, esplorare luoghi e analizzar
 
 **🚀 Completamente gratuito - Nessuna API Key richiesta!**
 
-## ✨ Funzionalità
+## ✨ Funzionalità   
 
 ### 1. 📅 Smart Trip Planner (Pianificatore)
 Crea itinerari di viaggio dettagliati giorno per giorno in pochi secondi.

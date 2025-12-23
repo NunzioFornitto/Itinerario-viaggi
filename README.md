@@ -15,7 +15,7 @@ Crea itinerari di viaggio dettagliati giorno per giorno in pochi secondi.
 ### 2. 🗺️ Local Explorer (Esplora)
 Trova i posti migliori intorno a te o in una città specifica.
 - **Smart Search**: L'IA capisce se cerchi "Vicino a me" (usa il GPS) o "A Parigi" (usa la ricerca globale).
-- **Dati Reali**: Integrazione con **OpenStreetMap (Nominatim)** per trovare luoghi reali, indirizzi e coordinate senza costi.
+- **Dati Reali**: Integrazione con **OpenStreetMap (Nominatim)** per trovare luoghi reali, indirizzi e coordinate senza costi.   
 - **Mappe**: Schede interattive che portano direttamente alla posizione su Google Maps.
 
 ### 3. 📸 AI Lens (Visione)

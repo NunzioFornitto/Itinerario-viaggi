@@ -55,7 +55,7 @@ Scatta o carica una foto di un monumento per sapere cos'è.
 4. **Apri il browser**:
    Visita `http://localhost:5173` (o la porta indicata).   
 
-## 🔒 Privacy & Sicurezza
+## 🔒 Privacy & Sicurezza   
 - **Nessuna API Key**: Non serve inserire carte di credito o chiavi di OpenAI/Google.
 - **GPS Privacy**: La posizione viene usata esclusivamente nel browser per l'Explorer "Vicino a me" e non viene salvata.
 
